@@ -1,75 +1,87 @@
-# React + TypeScript + Vite
+# User Onboarding Flow
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A multi-step onboarding application built with React, TypeScript, Redux Toolkit, Formik, and Material UI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Login page with credential validation
+- Multi-step onboarding process
+  - Personal Profile
+  - Favorite Songs
+  - Payment Information
+  - Success Screen
+- Redux Toolkit state management
+- Formik + Yup form validation
+- LocalStorage persistence
+- Resume onboarding after browser refresh
+- Automatic redirection based on onboarding status
+- Protected routes
 
-## React Compiler
+## Demo Credentials
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Username:
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
-
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
-
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```txt
+user123
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+Password:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+```txt
+password123
 ```
+
+## Tech Stack
+
+- React
+- TypeScript
+- Redux Toolkit
+- React Redux
+- React Router DOM
+- Formik
+- Yup
+- Material UI
+
+## Installation
+
+```bash
+git clone <repository-url>
+
+cd onboarding-app
+
+npm install
+
+npm run dev
+```
+
+## Project Structure
+
+```txt
+src
+├── app
+├── components
+│   └── onboarding
+├── features
+│   ├── auth
+│   └── onboarding
+├── pages
+├── routes
+├── types
+├── utils
+└── App.tsx
+```
+
+## Persistence
+
+Application state is persisted using localStorage.
+
+The onboarding progress is restored when:
+
+- Browser is refreshed
+- Browser is closed and reopened
+
+Completed users are redirected directly to the Home Page on subsequent visits.
+
+## Author
+
+Akshay Raut
