@@ -82,6 +82,14 @@ The onboarding progress is restored when:
 
 Completed users are redirected directly to the Home Page on subsequent visits.
 
+## Screenshots
+<img width="878" height="829" alt="Screenshot 2026-08-26 at 01 25 24" src="https://github.com/user-attachments/assets/5436874a-9800-45c6-a65d-e3e28078bf75" />
+<img width="1296" height="814" alt="Screenshot 2026-08-26 at 01 27 02" src="https://github.com/user-attachments/assets/83b8988b-38b4-4137-9837-f81b789663a4" />
+<img width="1296" height="814" alt="Screenshot 2026-08-26 at 01 27 37" src="https://github.com/user-attachments/assets/f378831e-d290-4e59-9178-d7c03dd22684" />
+<img width="1296" height="814" alt="Screenshot 2026-08-26 at 01 28 05" src="https://github.com/user-attachments/assets/db2f0ec8-decc-4c88-8ab2-b29fb90c3ea8" />
+<img width="1296" height="634" alt="Screenshot 2026-08-26 at 01 28 29" src="https://github.com/user-attachments/assets/ea068052-eb94-4d94-94a3-18381c8815e6" />
+
+
 ## Author
 
 Akshay Raut
